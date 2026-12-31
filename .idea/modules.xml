@@ -2,11 +2,8 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/Flask.iml" filepath="$PROJECT_DIR$/.idea/Flask.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/equityadaptiveframework.github.io.iml" filepath="$PROJECT_DIR$/.idea/equityadaptiveframework.github.io.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/flask-example-celery.iml" filepath="$PROJECT_DIR$/.idea/flask-example-celery.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/flaskr.iml" filepath="$PROJECT_DIR$/.idea/flaskr.iml" />
-      <module fileurl="file://$PROJECT_DIR$/.idea/js_example.iml" filepath="$PROJECT_DIR$/.idea/js_example.iml" />
     </modules>
   </component>
 </project>
